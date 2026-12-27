@@ -1,0 +1,7 @@
+@import "tailwindcss";
+:root { --bg:#dfe2ea; --surface:#fff; --side:#faf9fd; --card:#fff; --ink:#201c3d; --muted:#6f6c85; --primary:#35299f; --accent:#f68a66; }
+.dark { --bg:#0e0c1c; --surface:#17142b; --side:#1d1936; --card:#25204a; --ink:#f1efff; --muted:#a7a3c6; --primary:#6c5ce7; }
+@theme inline { --color-bg:var(--bg); --color-surface:var(--surface); --color-side:var(--side); --color-card:var(--card); --color-ink:var(--ink); --color-muted:var(--muted); --color-primary:var(--primary); --color-accent:var(--accent); --shadow-soft:0 14px 30px -14px rgb(53 41 159/.28); }
+body { background:var(--bg); color:var(--ink); font-family:"Figtree",system-ui,sans-serif; }
+input,textarea { width:100%; background:var(--card); border-radius:.75rem; padding:.75rem; box-shadow:var(--shadow-soft); }
+@media print { body * { visibility:hidden } #pack,#pack * { visibility:visible } #pack { position:absolute; inset:0; color:#000 } }
